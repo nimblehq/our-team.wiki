@@ -19,10 +19,10 @@ com.nimbl3.project
 ├─ utils 
 ├─ events
 └─ ui
-   ├─ adapters
-   ├─ views 
-   ├─ dialogs
-   └─ fragments
+│  ├─ adapters
+│  ├─ views 
+│  ├─ dialogs
+│  └─ fragments
 ├─ ProjectApplication.java
    
 ```
