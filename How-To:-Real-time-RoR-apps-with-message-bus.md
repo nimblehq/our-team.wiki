@@ -38,12 +38,14 @@ Now you are ready for **REAL-TIME**
 
 ## Example
 
+**_Simple Project_**
+
 Let's say you have a Notification model and you would like to notify to all users that currently using your application when a new notification was created, you can publish-subscribe the data like,
     
 **Server side**
 
 ```ruby
-# app/model/notification.rb
+# app/models/notification.rb
 
 class Notification < ActiveRecord::Base
   after_create :publish_new_notification
@@ -76,4 +78,71 @@ MessageBus.subscribe("notifications/new", function(data){
     });    
 });
 ```
+
+**_Zeemi Project_**
+
+This is another example from Zeemi project, in this one we use message_bus to publish data from api to clients when the status of channel is changed as a result the video player on the viewer side will be turned on/off automatically without refreshing the page.
+
+ **Server side**
+
+```ruby
+# app/models/channel.rb
+
+class Channel < ActiveRecord::Base
+  after_update :publish_live_status
+
+  private
+    # Publish message to message_bus - when users start/stop broadcasting
+    def publish_live_status
+      if self.is_live_changed?
+        # For channel viewer
+        is_private = self.latest_stream.present? ? self.latest_stream.is_private : false
+        MessageBus.publish "/channels/#{self.external_id}", { is_live: self.is_live, is_private: is_private }
+      end
+    end
+end
+```
+
+ **Client side**
+
+```javascript
+// app/assets/javascripts/app-channel.js
+
+...
+...
+// Auto refresh channel when is_live status of channel is updated on the API side 
+// (publish_live_status method in Channel model)
+autoRefreshChannelStatus: function(){
+    var channelId = $('.video-inner-container').data('id'),
+        channelType = $('.video-inner-container').data('channel-type'),
+        channelFollowed = $('.video-inner-container').data('channel-followed');
+
+    MessageBus.start();
+    MessageBus.callbackInterval = 10 * 1000;
+
+    MessageBus.subscribe('/channels/' + channelId, function(data){
+        if(channelType == "viewer"){
+            var $viewerOnline  = $('.viewer-online');
+            var $viewerOffline = $('.viewer-offline');
+
+            // Data from message_bus
+            var isLive = data['is_live'];
+            var isPrivate = data['is_private'];
+
+           if ((!isPrivate) || (isPrivate && channelFollowed)) {
+               if ( isLive ) {
+                   $viewerOnline.fadeIn();
+                   $viewerOffline.hide();
+               } else {
+                   $viewerOnline.hide();
+                   $viewerOffline.fadeIn();
+               }
+           }
+        }
+    });
+},
+...
+...
+```
+
 For more information about 'message_bus' gem, please visit [this repo](https://github.com/SamSaffron/message_bus)
