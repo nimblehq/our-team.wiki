@@ -38,50 +38,7 @@ Now you are ready for **REAL-TIME**
 
 ## Example
 
-**_Simple Project_**
-
-Let's say you have a Notification model and you would like to notify to all users that currently using your application when a new notification was created, you can publish-subscribe the data like,
-    
-**Server side**
-
-```ruby
-# app/models/notification.rb
-
-class Notification < ActiveRecord::Base
-  after_create :publish_new_notification
-
-  private 
-    def publish_new_notification
-      MessageBus.publish "notifications/new", self.to_json
-    end
-end
-```
-
-**Client side**
-
-```javascript
-// notification.js
-
-MessageBus.start(); // call once at startup
-
-// how often do you want the callback to fire in ms
-MessageBus.callbackInterval = 500;
-MessageBus.subscribe("notifications/new", function(data){
-    // data = data shipped from server side
-    // Convert a JSON string to an object
-    var dataObject = JSON.parse(data);
-    
-    // Alert a notification to the users using sweetAlert
-    swal({
-        title: dataObject.title,
-        text: dataObject.description
-    });    
-});
-```
-
-**_Zeemi Project_**
-
-This is another example from Zeemi project, in this one we use message_bus to publish data from api to clients when the status of channel is changed as a result the video player on the viewer side will be turned on/off automatically without refreshing the page.
+In this example we use message_bus to publish data from api to clients when the status of channel is changed as a result the video player on the viewer side will be turned on/off automatically without refreshing the page.
 
  **Server side**
 
