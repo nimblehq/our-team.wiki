@@ -23,6 +23,6 @@ com.nimbl3.project
 │  ├─ views 
 │  ├─ dialogs
 │  └─ fragments
-├─ ProjectApplication.java
+└─ ProjectApplication.java
    
 ```
