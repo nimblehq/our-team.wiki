@@ -2,7 +2,7 @@ The toolkit and guidelines that power Nimbl3.
 
 ### Code Style Guides
 
-* [HTML+CSS](https://github.com/nimbl3/our-team/wiki/Code-Style-Guide:-HTML-&-CSS)
+* [HTML & CSS](https://github.com/nimbl3/our-team/wiki/Code-Style-Guide:-HTML-&-CSS)
 * Ruby (TODO)
 * Javascript (TODO)
 * [Android](https://github.com/nimbl3/our-team/wiki/Code-Style-Guide:-Android)
