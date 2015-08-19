@@ -18,7 +18,7 @@ com.nimbl3.project
 ├─ managers
 ├─ utils 
 ├─ events
-└─ ui
+├─ ui
 │  ├─ adapters
 │  ├─ views 
 │  ├─ dialogs
