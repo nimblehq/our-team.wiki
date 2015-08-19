@@ -1,6 +1,6 @@
 ## 1. Setup Redis
 
-Make sure that **Redis** is installed on the machine.
+Make sure that Redis is installed on the machine.
 
 To install Redis, enter the following command:
     
@@ -24,7 +24,7 @@ First add 'message_bus' gem in Gemfile and run bundle install:
 
     gem 'message_bus'
 
-Next, copy `message-bus.js` file from [this repo](https://github.com/SamSaffron/message_bus/blob/master/assets/message-bus.js), place it in `vendor/assets/javascripts` or `app/assets/javascripts` folder and then include the following in `application.js`
+Next, copy `message-bus.js` file from [this](https://github.com/SamSaffron/message_bus/blob/master/assets/message-bus.js), place it in `vendor/assets/javascripts` or `app/assets/javascripts` folder and then include the following in `application.js`
 
     //= require message-bus
 
@@ -65,13 +65,15 @@ MessageBus.start(); // call once at startup
 // how often do you want the callback to fire in ms
 MessageBus.callbackInterval = 500;
 MessageBus.subscribe("notifications/new", function(data){
+    // data = data shipped from server side
     // Convert a JSON string to an object
     var dataObject = JSON.parse(data);
     
-    // Alert the notification to the user using sweetAlert
+    // Alert a notification to the users using sweetAlert
     swal({
         title: dataObject.title,
         text: dataObject.description
     });    
 });
 ```
+For more information about 'message_bus' gem, please visit [this repo](https://github.com/SamSaffron/message_bus)
