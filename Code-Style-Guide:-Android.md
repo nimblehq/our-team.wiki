@@ -58,3 +58,41 @@ The combination of Robospice, Picasso, Retrofit and OkHttp allows to write less 
 
 TODO: RXJava 
 TODO: Otto vs GreenRobot?
+
+### Resources [WIP]
+
+**Naming.** Follow the convention of prefixing the type, as in `type_foo_bar.xml`. Examples: `fragment_contact_details.xml`, `view_primary_button.xml`, `activity_main.xml`.
+
+**Organizing layout XMLs.** If you're unsure how to format a layout XML, the following convention may help.
+
+- One attribute per line, indented by 4 spaces
+- `android:id` as the first attribute always. To name attributes id's we could follow the following convention
+`parent_name_{object_type}_id`
+
+object_type: tv for TextView, iv for ImageView 
+
+- `style` comes second
+- `android:layout_****` attributes after style if any
+- Rather than hard coding `android:text`, consider using [Designtime attributes](http://tools.android.com/tips/layout-designtime-attributes) available for Android Studio such as `tools:src`, `tools:text`.
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+
+    <TextView
+        android:id="@+id/name"
+        style="@style/"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:text="@string/name" />
+
+    <include layout="@layout/reusable_part" />
+
+</LinearLayout>
+```
