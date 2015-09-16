@@ -10,6 +10,7 @@ The toolkit and guidelines that power Nimbl3.
 
 ### Articles
 * [New feature in Xcode7](https://github.com/nimbl3/our-team/wiki/New-Feature-in-Xcode7)
+
 #### Ruby
 
 * [How to use the gem message_bus](https://github.com/nimbl3/our-team/wiki/How-To:-Real-time-RoR-apps-with-message-bus)
