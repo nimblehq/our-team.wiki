@@ -17,7 +17,7 @@ We can define the relationship just from belonged model parse will take care of 
 Seed data can be added manually we refer to other model by objectId in relation or pointer field.
 ![screenshot](https://i.imgur.com/07mmEWf.png)  
   
-Also watch out ACL (Access control when seeding the database)  
+Also watch out ACL field (Access control) when seeding the database  
 ![screenshot](https://i.imgur.com/msqv5No.png)  
 
 ## REST API
