@@ -8,7 +8,7 @@ The toolkit and guidelines that power Nimbl3.
 * [Android](https://github.com/nimbl3/our-team/wiki/Code-Style-Guide:-Android)
 * iOS (TODO)
 
-### Articles
+### iOS
 * [New feature in Xcode7](https://github.com/nimbl3/our-team/wiki/New-Feature-in-Xcode7)
 
 #### Ruby
