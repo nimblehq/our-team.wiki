@@ -3,7 +3,7 @@ New interesting feature
 * Storyboard Reference
 This a new feature for separate a large story board to many story board for easier to manage every scene and improvement performance when loading file 
 
-![](http://imgur.com/Bt8HqT1)
+![](http://i.imgur.com/4ezSRrU.png?1)
 
 * On-Demand resource
 On-Demand resource is a new feature of asset catalog. it's make for re-produce size of the app when downloading app from Appstore. in technically the app not download all of the image resource at the first time, just download only require image resource. then we can download the image resource by tag from Appstore in background process
