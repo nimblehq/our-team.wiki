@@ -1,5 +1,5 @@
 # **iOS9**
-this is an interesting part of a lot of change in iOS9. you can see a full part of a change in this [What's new in iOS9](https://developer.apple.com/library/prerelease/ios/releasenotes/General/WhatsNewIniOS/Articles/iOS9.html)
+this is an interesting part of a lot of change in iOS9. you can see a full part of a change in this [What's New in iOS9](https://developer.apple.com/library/prerelease/ios/releasenotes/General/WhatsNewIniOS/Articles/iOS9.html)
 
 * Multitasking Enhancements for iPad
 This feature is about iPad can be run two app in the same screen as the same time
@@ -41,4 +41,5 @@ this is a new ui element from apple it's work like and list view of Android. you
 ![](http://i.imgur.com/0t49RI5.png)
 
 * MapKit Framework
-in iOS9 MapKit can estimate ETA to destination and now can fully customized an Annotations instead of add subview into annotation
+in iOS9 MapKit can estimate ETA to destination and now can fully customise an Annotations instead of add subview into annotation
+[MKETAResponse](https://developer.apple.com/library/ios/documentation/MapKit/Reference/MKETAResponse_class/index.html#//apple_ref/occ/cl/MKETAResponse)
