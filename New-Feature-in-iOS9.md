@@ -1,10 +1,11 @@
-## # **iOS9**
+# **iOS9**
 this is an interesting part of a lot of change in iOS9. you can see a full part of a change in this (https://developer.apple.com/library/prerelease/ios/releasenotes/General/WhatsNewIniOS/Articles/iOS9.html)
 
 * Multitasking Enhancements for iPad
 This feature is about iPad can be run two app in the same screen as the same time
 [Adopting Multitasking Enhancements on iPad](https://developer.apple.com/library/prerelease/ios/documentation/WindowsViews/Conceptual/AdoptingMultitaskingOniPad/index.html#//apple_ref/doc/uid/TP40015145-CH3-SW1)
 
+![](http://i.imgur.com/Nqz1ask.png?1)
 * 3D Touch
 3D Touch is a new feature of UITouch and in iOS9.1 it support an Apple Pencil.
 Now UITouch have more feature for detect which type of touch by UITouchType, UITouch can detect a force of touch by force value. by the way the force of the touch support on some devices
