@@ -29,17 +29,17 @@ Now UITouch have more feature for detect which type of touch by UITouchType, UIT
 
 * Support for Right-to-Left Languages
 iOS9 can automatic flip the UI for Arabic language
-[Supporting Right-to-Left Languages](https://developer.apple.com/library/prerelease/ios/documentation/MacOSX/Conceptual/BPInternational/SupportingRight-To-LeftLanguages/SupportingRight-To-LeftLanguages.html#//apple_ref/doc/uid/10000171i-CH17-SW1)
+  * [Supporting Right-to-Left Languages](https://developer.apple.com/library/prerelease/ios/documentation/MacOSX/Conceptual/BPInternational/SupportingRight-To-LeftLanguages/SupportingRight-To-LeftLanguages.html#//apple_ref/doc/uid/10000171i-CH17-SW1)
 
 ![](http://i.imgur.com/8lAJNR1.png)
 
 * UIStackView
 this is a new ui element from apple it's work like and list view of Android. you set alignment vertical or horizontal
 
-[UIStackView](https://developer.apple.com/library/prerelease/ios/documentation/UIKit/Reference/UIStackView_Class_Reference/)
+  * [UIStackView](https://developer.apple.com/library/prerelease/ios/documentation/UIKit/Reference/UIStackView_Class_Reference/)
 
 ![](http://i.imgur.com/0t49RI5.png)
 
 * MapKit Framework
 in iOS9 MapKit can estimate ETA to destination and now can fully customise an Annotations instead of add subview into annotation
-[MKETAResponse](https://developer.apple.com/library/ios/documentation/MapKit/Reference/MKETAResponse_class/index.html#//apple_ref/occ/cl/MKETAResponse)
+  * [MKETAResponse](https://developer.apple.com/library/ios/documentation/MapKit/Reference/MKETAResponse_class/index.html#//apple_ref/occ/cl/MKETAResponse)
