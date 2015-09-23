@@ -19,7 +19,7 @@ Now UITouch have more feature for detect which type of touch by UITouchType, UIT
 
     * [Sample Code](https://developer.apple.com/library/ios/samplecode/ApplicationShortcuts/Introduction/Intro.html)
 
-    * Class ref
+    * [UITouch Class Ref.](https://developer.apple.com/library/prerelease/ios/documentation/UIKit/Reference/UITouch_Class/index.html)
     * [UIApplicationShortcutItem](https://developer.apple.com/library/ios/documentation/UIKit/Reference/UIApplicationShortcutItem_class/#//apple_ref/doc/uid/TP40016501-CH1-SW8)
 
     * [UIMutableApplicationShortcutItem](https://developer.apple.com/library/ios/documentation/UIKit/Reference/UIMutableApplicationShortcutItem_class/)
