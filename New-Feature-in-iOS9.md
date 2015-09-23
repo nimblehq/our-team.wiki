@@ -11,18 +11,18 @@ This feature is about iPad can be run two app in the same screen as the same tim
 Now UITouch have more feature for detect which type of touch by UITouchType, UITouch can detect a force of touch by force value. by the way the force of the touch support on some devices
   * [Adopting 3D Touch on iPhone](https://developer.apple.com/library/prerelease/ios/documentation/UserExperience/Conceptual/Adopting3DTouchOniPhone/)
 
-for new feature of 3DTouch iOS9 Provide a new feature ApplicationShortcuts
+  * for new feature of 3DTouch iOS9 Provide a new feature ApplicationShortcuts
 
-![](http://i.imgur.com/NDzD36N.png?1)
+  * ![](http://i.imgur.com/NDzD36N.png?1)
 
-so we can implement that by following guide line of Apple 
+  * so we can implement that by following guide line of Apple 
 
-[Sample Code](https://developer.apple.com/library/ios/samplecode/ApplicationShortcuts/Introduction/Intro.html)
+    * [Sample Code](https://developer.apple.com/library/ios/samplecode/ApplicationShortcuts/Introduction/Intro.html)
 
-Class ref
-[UIApplicationShortcutItem](https://developer.apple.com/library/ios/documentation/UIKit/Reference/UIApplicationShortcutItem_class/#//apple_ref/doc/uid/TP40016501-CH1-SW8)
+    * Class ref
+    * [UIApplicationShortcutItem](https://developer.apple.com/library/ios/documentation/UIKit/Reference/UIApplicationShortcutItem_class/#//apple_ref/doc/uid/TP40016501-CH1-SW8)
 
-[UIMutableApplicationShortcutItem](https://developer.apple.com/library/ios/documentation/UIKit/Reference/UIMutableApplicationShortcutItem_class/)
+    * [UIMutableApplicationShortcutItem](https://developer.apple.com/library/ios/documentation/UIKit/Reference/UIMutableApplicationShortcutItem_class/)
 
 [UIApplicationShortcutIcon](https://developer.apple.com/library/ios/documentation/UIKit/Reference/UIApplicationShortcutIcon_Class/)
 
@@ -36,5 +36,3 @@ this is a new ui element from apple it's work like and list view of Android. you
 
 * MapKit Framework
 in iOS9 MapKit can estimate ETA to destination and now can fully customized an Annotations instead of add subview into annotation
-
-* Contacts and Contacts U
