@@ -19,13 +19,12 @@ so we can implement that by following guide line of Apple
 
 [Sample Code](https://developer.apple.com/library/ios/samplecode/ApplicationShortcuts/Introduction/Intro.html)
 
-* Class ref
-**  [UIApplicationShortcutItem](https://developer.apple.com/library/ios/documentation/UIKit/Reference/UIApplicationShortcutItem_class/#//apple_ref/doc/uid/TP40016501-CH1-SW8)
+Class ref
+[UIApplicationShortcutItem](https://developer.apple.com/library/ios/documentation/UIKit/Reference/UIApplicationShortcutItem_class/#//apple_ref/doc/uid/TP40016501-CH1-SW8)
 
-** [UIMutableApplicationShortcutItem](https://developer.apple.com/library/ios/documentation/UIKit/Reference/UIMutableApplicationShortcutItem_class/)
+[UIMutableApplicationShortcutItem](https://developer.apple.com/library/ios/documentation/UIKit/Reference/UIMutableApplicationShortcutItem_class/)
 
-** [UIApplicationShortcutIcon](https://developer.apple.com/library/ios/documentation/UIKit/Reference/UIApplicationShortcutIcon_Class/)
-
+[UIApplicationShortcutIcon](https://developer.apple.com/library/ios/documentation/UIKit/Reference/UIApplicationShortcutIcon_Class/)
 
 
 * Support for Right-to-Left Languages
