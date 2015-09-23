@@ -43,3 +43,7 @@ this is a new ui element from apple it's work like and list view of Android. you
 * MapKit Framework
 in iOS9 MapKit can estimate ETA to destination and now can fully customise an Annotations instead of add subview into annotation
   * [MKETAResponse](https://developer.apple.com/library/ios/documentation/MapKit/Reference/MKETAResponse_class/index.html#//apple_ref/occ/cl/MKETAResponse)
+
+
+* App Transport Security
+  * [App Transport Security Technote](https://developer.apple.com/library/prerelease/ios/technotes/App-Transport-Security-Technote/)
