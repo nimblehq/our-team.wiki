@@ -10,7 +10,7 @@ This feature is about iPad can be run two app in the same screen as the same tim
 3D Touch is a new feature of UITouch and in iOS9.1 it support an Apple Pencil.
 Now UITouch have more feature for detect which type of touch by UITouchType, UITouch can detect a force of touch by force value. by the way the force of the touch support on some devices
 
-[Adopting 3D Touch on iPhone](https://developer.apple.com/library/prerelease/ios/documentation/UserExperience/Conceptual/Adopting3DTouchOniPhone/)
+** [Adopting 3D Touch on iPhone](https://developer.apple.com/library/prerelease/ios/documentation/UserExperience/Conceptual/Adopting3DTouchOniPhone/)
 
 for new feature of 3DTouch iOS9 Provide a new feature ApplicationShortcuts
 
