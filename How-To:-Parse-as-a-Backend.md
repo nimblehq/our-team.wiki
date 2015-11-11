@@ -2,9 +2,6 @@
 Create new class inside Data tab:  
 ![screenshot](https://i.imgur.com/Kobyk8U.png?1)  
   
-Create new class inside Data tab:  
-![screenshot](https://i.imgur.com/Kobyk8U.png?1)  
-  
 There are some special function predefined class available The User class is the most likely to be used.  
 ![screenshot](https://i.imgur.com/2ISRYZj.png)  
 Just pick custom class to define our regular models.  
