@@ -5,17 +5,17 @@ Below picture is SVG structure that we use in our team.
 <?xml version="1.0" encoding="utf-8"?>
 <svg version="1.1" xmlns="http://www.w3.org/2000/svg" 
      xmlns:xlink="http://www.w3.org/1999/xlink"
-     viewBox="0 0 16 32">
+     width="16" height="64">
   
   <!-- viewBox="x y width height" -->
   <!-- height is number of symbol * height of symbol -->
 
   <defs>
     <!-- every symbol tag (icon) is in defs tag -->
-    <symbol id="example" width="16" height="16" viewBox="0 0 16 16">
+    <symbol id="example" width="16" height="16">
       <!-- code for icon svg -->
     </symbol>
-    <symbol id="example-2" width="16" height="16" viewBox="0 0 16 16">
+    <symbol id="example-2" width="16" height="16">
       <!-- code for icon svg -->
     </symbol>
   </defs>
@@ -29,5 +29,7 @@ Below picture is SVG structure that we use in our team.
 ```
 
 ## 2. Meaning of tags in SVG file 
-1. `<svg></svg>` important attributes is 
-   * aaaaa
+1. `<svg></svg>` 
+   - setting up **xlink namespace** to standard xlink namespace. 
+   - **Why** we want to setup this namespace, **because** any time you want to refer to a xlink element or attribute on the svg element or any of its children, you have to use it in combination with the xlink prefix. 
+   - **viewBox** attribute
