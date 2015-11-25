@@ -83,5 +83,37 @@ Below picture is SVG structure that we use in our team.
 
 ![](http://i.imgur.com/EK3CpTu.png)
 
-## 4. Use it in CSS
+## 4. Use with CSS
+In HTML file, example 
+- `<i>` tag in html like this: 
+```
+i class="icon icon-globe"
+i class="icon icon-source"
+i class="icon icon-track"
+```
+
+In CSS file, example
+```
+.icon {
+  width: 3rem;
+  height: 3rem;
+  background: image_url('exmaple-sprite.svg') no-repeat;
+  background-size: cover;
+  padding: 0;
+}
+
+$position-of-icons: 100%/(//number of icons minus 1); 
+
+.icon-globe {
+  background-position: 50% 0;
+}
+
+.icon-source {
+  background-position: 50% $position-of-icons*1;
+}
+
+.icon-track {
+  background-position: 50% $position-of-icons*2;
+}
+```
 
