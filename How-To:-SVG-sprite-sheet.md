@@ -79,8 +79,9 @@ Below picture is SVG structure that we use in our team.
   <use xlink:href="#icon-collaborate" transform="translate(0, 48)"/>
 </svg>
 ```
-
 **Result of this SVG sprite sheet**
 
+![](http://i.imgur.com/EK3CpTu.png)
 
+## 4. Use it in CSS
 
