@@ -81,7 +81,7 @@ Below picture is SVG structure that we use in our team.
 ```
 **Result of this SVG sprite sheet**
 
-![](http://i.imgur.com/EK3CpTu.png)
+![](http://i.imgur.com/S3YJ3Ob.png)
 
 ## 4. Use with CSS
 In HTML file, example 
@@ -116,4 +116,3 @@ $position-of-icons: 100%/(//number of icons minus 1);
   background-position: 50% $position-of-icons*2;
 }
 ```
-
