@@ -1,5 +1,9 @@
-## 1. Structure of SVG sprite sheet 
-Below picture is SVG structure that we use in our team.
+## Usage of sprite images
+
+
+## Structure and definitions
+
+Below is an example of the structure of a SVG sprite image:
 
 ```
 <?xml version="1.0" encoding="utf-8"?>
@@ -28,7 +32,6 @@ Below picture is SVG structure that we use in our team.
 </svg>
 ```
 
-## 2. Meaning of tags in SVG file 
 1. `<svg></svg>` 
    - setting up ``xmlns:xlink`` to standard xlink namespace. 
    - **Why** we want to setup this namespace, **because** any time you want to refer to a xlink element or attribute on the svg element or any of its children, you have to use it in combination with the xlink prefix. 
@@ -46,7 +49,7 @@ Below picture is SVG structure that we use in our team.
   - use `xlink:href` attribute to link to the symbol tag by id
   - `transform` attribute is for set x and y coordinate of element
 
-## 3. Example of SVG sprite sheet
+## How-to combine SVG images
 
 ```
 <?xml version="1.0" encoding="utf-8"?>
