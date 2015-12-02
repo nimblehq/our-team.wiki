@@ -1,5 +1,9 @@
 ## Usage of sprite images
+An image sprite is a collection of images put into a single image.
 
+A web page with many images can take a long time to load and generates multiple server requests.
+
+Using image sprites will reduce the number of server requests and save bandwidth.
 
 ## Structure and definitions
 
@@ -86,7 +90,37 @@ Below is an example of the structure of a SVG sprite image:
 
 ![](http://i.imgur.com/S3YJ3Ob.png)
 
-## 4. Use with CSS
+# Process
+### Export Icon
+- Open Sketch, and select the icon that you want to export
+
+  ![](http://i.imgur.com/EV3HG2Z.png)
+
+- Then, on the right side menu of Sketch. Change size of icon to 16 x 16 pixels following below image
+
+  ![](http://i.imgur.com/GVtTKEp.png)
+
+- On the right bottom side menu of Sketch. Click **Make Exportable** and then change format export type to **SVG** , then click **Export Shape** button
+
+  ![](http://i.imgur.com/YSaDfF9.png)
+
+- Finally, open icon **SVG** file. Copy `<path>` into  `<symbol>` tag in our svg file (structure following section **Structure and definitions** )
+
+### (Optional): If size of exported icon don't have width x height equal 16 x 16 
+- Use [icomoon](https://icomoon.io/app)
+- After enter to icomoon by above link, you will see **Import Icons** button on navbar just click it, and upload the icon
+- Then you will see icon that uploaded.
+
+  ![](http://i.imgur.com/xOT0Ux2.png)
+
+- Select the icon that want to create sprite sheet, then click **Generate SVG, PNG, PDF** on bottom of website
+- Click **Preferences** button on navbar, and set following below image
+
+  ![](http://i.imgur.com/bPMaZRt.png)
+- In downloaded folder, you will see sprite folder, enter it and open **sprite.svg**. Copy `<path>` into  `<symbol>` tag in our **SVG** file (structure following section **Structure and definitions** )
+
+
+### Use with CSS
 In HTML file, example 
 - `<i>` tag in html like this: 
 ```
