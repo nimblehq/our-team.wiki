@@ -13,6 +13,7 @@ Below is an example of the structure of a SVG sprite image:
 <?xml version="1.0" encoding="utf-8"?>
 <svg version="1.1" xmlns="http://www.w3.org/2000/svg" 
      xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="16" height="32"
      viewBox="0 0 16 32">
   
   <!-- viewBox="x y width height" -->
