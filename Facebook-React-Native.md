@@ -1,4 +1,4 @@
-React Native is use for building Native Application based on JavaScript and React. So we already learned, we can write an application on Both iOS and Android Platform.
+React Native is use for building Native Application based on JavaScript and React. So once we already learned, we can write an application on Both iOS and Android Platform.
 
 ##Installation
 - install Node.js
