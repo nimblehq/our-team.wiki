@@ -46,3 +46,14 @@ You can have many style on one component by specify in ```[styles.style1, styles
 Also you can have a condition style by ```[styles.base, this.state.active && styles.active]```. so the ```styles.active``` will be apply when state of component is active.
 
 More about [using styles](http://facebook.github.io/react-native/docs/style.html#using-styles) | [styling properties](https://facebook.github.io/react-native/docs/style.html#supported-properties)
+
+##Running and Debugging
+You can run the app by running ```react-native run-android``` on your project directory. And when there is any change on your code and you want to run. You can shake the device or click menu button on emulator, the dev menu will appear. Then select reload JS and it will reload your app again.
+
+**Auto reload app when JS is changed**
+
+If you would like to have the app reloaded whenever you change your code and save. You can select **Dev Settings** from dev menu and tick **Auto reload on JS Change**. Also you have to set up host and port on **Debug server host & port for device**.
+
+**Debug in Chrome**
+
+You can also use ```console.log``` for debugging your code. Select **Debug in Chrome** in dev menu to see your log in chrome browser.
