@@ -15,7 +15,9 @@ Below is an example of the structure of a SVG sprite image:
      xmlns:xlink="http://www.w3.org/1999/xlink"
      width="16" height="32">
 
-  <!-- height is number of symbol * height of symbol -->
+  <!-- width is width size of each icon -->
+  <!-- height is number of icon * height of icon -->
+  <!-- in this case, we want each icon has size 16 * 16 -->
 
   <defs>
     <!-- every symbol tag (icon) is in defs tag -->
