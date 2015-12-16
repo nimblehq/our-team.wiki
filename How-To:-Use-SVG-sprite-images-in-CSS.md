@@ -95,17 +95,13 @@ Below is an example of the structure of a SVG sprite image:
 
   ![](http://i.imgur.com/EV3HG2Z.png)
 
-- Then, on the right side menu of Sketch. Change size of icon to 16 x 16 pixels following below image
-
-  ![](http://i.imgur.com/GVtTKEp.png)
-
 - On the right bottom side menu of Sketch. Click **Make Exportable** and then change format export type to **SVG** , then click **Export Shape** button
 
   ![](http://i.imgur.com/YSaDfF9.png)
 
 - Finally, open icon **SVG** file. Copy `<path>` into  `<symbol>` tag in our svg file (structure following section **Structure and definitions** )
 
-### (Optional): If size of exported icon don't have width x height equal 16 x 16 
+### (Optional): If it doesn't show the right icon in SVG
 - Use [icomoon](https://icomoon.io/app)
 - After enter to icomoon by above link, you will see **Import Icons** button on navbar just click it, and upload the icon
 - Then you will see icon that uploaded.
