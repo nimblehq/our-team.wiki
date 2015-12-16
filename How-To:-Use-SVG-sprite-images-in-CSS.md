@@ -13,18 +13,16 @@ Below is an example of the structure of a SVG sprite image:
 <?xml version="1.0" encoding="utf-8"?>
 <svg version="1.1" xmlns="http://www.w3.org/2000/svg" 
      xmlns:xlink="http://www.w3.org/1999/xlink"
-     width="16" height="32"
-     viewBox="0 0 16 32">
-  
-  <!-- viewBox="x y width height" -->
+     width="16" height="32">
+
   <!-- height is number of symbol * height of symbol -->
 
   <defs>
     <!-- every symbol tag (icon) is in defs tag -->
-    <symbol id="example" width="16" height="16">
+    <symbol id="example">
       <!-- code for icon svg -->
     </symbol>
-    <symbol id="example-2" width="16" height="16">
+    <symbol id="example-2">
       <!-- code for icon svg -->
     </symbol>
   </defs>
