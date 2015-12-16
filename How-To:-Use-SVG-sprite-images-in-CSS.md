@@ -32,7 +32,7 @@ Below is an example of the structure of a SVG sprite image:
   <!-- use tag link to the symbol tag for display icon symbol in SVG sprite sheet -->
   <!-- translate(0,16) => position of symbol in sprite sheet x = 0, y = 16 -->  
 
-  <use xlink:href="#exmaple"/>
+  <use xlink:href="#exmaple" fill="#fff"/>
   <use xlink:href="#exmaple-2" transform="translate(0, 16)"/>
 </svg>
 ```
@@ -52,6 +52,7 @@ Below is an example of the structure of a SVG sprite image:
   - for take the symbol by id and render it to the SVG file
   - use `xlink:href` attribute to link to the symbol tag by id
   - `transform` attribute is for set x and y coordinate of element
+  - `fill` attribute use for fill color to the icon.
 
 ## How-to combine SVG images
 
