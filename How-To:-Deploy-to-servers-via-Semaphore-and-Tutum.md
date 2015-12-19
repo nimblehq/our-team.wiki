@@ -31,12 +31,6 @@ set -e
 # DOCKER_REPO
 
 
-#TUTUM_EMAIL="dev@nimbl3.com"
-#TUTUM_USER="nimbl3"
-#TUTUM_PASS="" PASS THIS FROM ENV
-#DOCKER_REPO="tutum.co/nimbl3/kub-experiments"
-
-
 function main() {
   if ! variablesSet ; then
     exit
