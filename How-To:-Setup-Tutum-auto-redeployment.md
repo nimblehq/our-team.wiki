@@ -25,7 +25,7 @@ Sample api calls to setup basic web app done via `tutum cli`:
 
 ```
 #!/bin/bash
-TUTUM_USER='tutum@nimbl3.com' 
+TUTUM_USER='nimbl3' #user not email! 
 TUTUM_APIKEY='***'
 
 
