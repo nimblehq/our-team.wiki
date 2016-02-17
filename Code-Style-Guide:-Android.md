@@ -218,6 +218,21 @@ System.out.println() (or printf() for native code) should never be used. System.
 If you're editing code, take a few minutes to look at the code around you and determine its style. If they use spaces around their if clauses, you should too.
 
 ### Activities and Fragments
+**Activity**
+- To call an Activity, we are using the treatment of putting a `public static void show()` method. Example:
+```
+public class MainActivity extends Activity {
+public static void show(Context ctx) {
+		Intent intent = new Intent(ctx, MainActivity.class);
+		ctx.startActivity(intent);
+	}
+...
+}
+```
+Then to call this Activity to showing up from another:
+```
+MainActivity.show();
+```
 
 **Fragment**
 
@@ -244,3 +259,6 @@ And when we want to create a fragment we can simply call
 ```java
 UserProfileFragment.newInstance(1);
 ```
+
+### Android 6 with API 23+
+- When developing application that need User Location, User's Contact list..., always checking for Runtime Permission to avoid providing regression issues. See [Requesting Permissions at Run Time](http://developer.android.com/training/permissions/requesting.html)
