@@ -101,3 +101,29 @@ object_type: tv for TextView, iv for ImageView
 
 </LinearLayout>
 ```
+
+**Fragment**
+
+Every fragment must have a static method called newInstance. In this method we should create fragment instance and set argument for this instance.
+
+```java
+public static UserProfileFragment newInstance(int userId) {
+   UserProfileFragment fragment = new UserProfileFragment();
+   Bundle args = new Bundle();
+   args.putInt(“userId”, userId);
+   fragment.setArguments(args);
+   return fragment;
+}
+```
+
+Then in onCreate we can get the argument for use in this instance.
+
+```java
+getArguments().getInt(“userId”, 0);
+```
+
+And when we want to create a fragment we can simply call
+
+```java
+UserProfileFragment.newInstance(1);
+```
