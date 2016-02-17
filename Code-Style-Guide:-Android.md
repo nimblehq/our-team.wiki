@@ -102,6 +102,8 @@ object_type: tv for TextView, iv for ImageView
 </LinearLayout>
 ```
 
+### Activities and Fragments
+
 **Fragment**
 
 Every fragment must have a static method called newInstance. In this method we should create fragment instance and set argument for this instance.
