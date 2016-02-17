@@ -59,36 +59,36 @@ com.nimbl3.project
 
 ### Libraries
 
-**[ButterKnife](https://github.com/JakeWharton/butterknife/)** Field and method binding for Android views which uses annotation processing to generate boilerplate code for you.
+- *[ButterKnife](https://github.com/JakeWharton/butterknife/)* Field and method binding for Android views which uses annotation processing to generate boilerplate code for you.
 
 ButterKnife allows you to remove boilerplate code in the way of findViewById and anonymous click listers. Is really useful to keep the codebase clean and as ButterKnife does the view, resource and listeners injection on compile time, seems ideal as we won't be adding performance overhead.
 
-*[Gson](https://github.com/google/gson)* is a Java library for converting Objects into JSON and vice-versa via a traditional JSON-POJO data binding. It's a lightweight library. Other alternatives:
+- *[Gson](https://github.com/google/gson)* is a Java library for converting Objects into JSON and vice-versa via a traditional JSON-POJO data binding. It's a lightweight library. Other alternatives:
 [Jackson](http://wiki.fasterxml.com/JacksonHome)
 [Json-smart](https://code.google.com/p/json-smart/) and [Boon JSON](https://github.com/RichardHightower/boon/wiki/Boon-JSON-in-five-minutes)
 
-*[RxAndroid](https://github.com/ReactiveX/RxAndroid)* *[RxJava](https://github.com/ReactiveX/RxJava)* Doing asynchronous and event-based programming on Android. It allows you to observe on event stream and react accordingly. [[0](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754)]. [[1](http://blog.futurice.com/tech-pick-of-the-week-rx-for-net-and-rxjava-for-android)], [[2](http://blog.futurice.com/top-7-tips-for-rxjava-on-android)], [[3](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754)], [[4](http://blog.futurice.com/android-development-has-its-own-swift)].
+- *[RxAndroid](https://github.com/ReactiveX/RxAndroid)* *[RxJava](https://github.com/ReactiveX/RxJava)* Doing asynchronous and event-based programming on Android. It allows you to observe on event stream and react accordingly. [[0](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754)]. [[1](http://blog.futurice.com/tech-pick-of-the-week-rx-for-net-and-rxjava-for-android)], [[2](http://blog.futurice.com/top-7-tips-for-rxjava-on-android)], [[3](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754)], [[4](http://blog.futurice.com/android-development-has-its-own-swift)].
 
 **Networking, caching, and images.** There are a couple of battle-proven solutions for performing requests to backend servers, which you should use perform considering implementing your own client. Use
 
-*[Robospice](https://github.com/stephanenicolas/robospice)* RoboSpice is a modular android library that makes writing asynchronous long running tasks easy. It helps to manage caching
+- *[Robospice](https://github.com/stephanenicolas/robospice)* RoboSpice is a modular android library that makes writing asynchronous long running tasks easy. It helps to manage caching
 
-*[Picasso](http://square.github.io/picasso/)* Picasso allows for hassle-free image loading in your application—often in one line of code!
+- *[Picasso](http://square.github.io/picasso/)* Picasso allows for hassle-free image loading in your application—often in one line of code!
 
-*[Retrofit](http://square.github.io/retrofit/)* Retrofit turns your REST API into a Java interface.
+- *[Retrofit](http://square.github.io/retrofit/)* Retrofit turns your REST API into a Java interface.
 
 For JSON API, we can implement Retrofit Converter to convert JSON response. To achieve that, we override fromBody and toBody method to convert from and to JSON then we set this converter to Robospice/Retrofit Request.
  
 Other alternatives: 
 [Volley](https://android.googlesource.com/platform/frameworks/volley) 
 
-*[OkHttp](http://square.github.io/okhttp/)* for efficient HTTP requests
+- *[OkHttp](http://square.github.io/okhttp/)* for efficient HTTP requests
 
 The combination of Robospice, Picasso, Retrofit and OkHttp allows to write less verbose applications.
 
-TODO: Otto vs GreenRobot?
+- TODO: Otto vs GreenRobot?
 
-*[Phraseapp](https://phraseapp.com/docs/guides/bootcamp/what-is-phraseapp/)* is a platform for software translation management whether it’s mobile apps or web software. We use this to finish the work on software localization projects with team.
+- *[Phraseapp](https://phraseapp.com/docs/guides/bootcamp/what-is-phraseapp/)* is a platform for software translation management whether it’s mobile apps or web software. We use this to finish the work on software localization projects with team.
 
 ## Coding Convention
 ### Resources [WIP]
