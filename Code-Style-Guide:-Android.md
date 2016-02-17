@@ -43,6 +43,8 @@ ButterKnife allows you to remove boilerplate code in the way of findViewById and
 [Jackson](http://wiki.fasterxml.com/JacksonHome)
 [Json-smart](https://code.google.com/p/json-smart/) and [Boon JSON](https://github.com/RichardHightower/boon/wiki/Boon-JSON-in-five-minutes)
 
+**[RxAndroid](https://github.com/ReactiveX/RxAndroid)** Doing asynchronous and event-based programming on Android. It allows you to observe on event stream and react accordingly. [Learn more about reactive programming](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754)
+
 **Networking, caching, and images.** There are a couple of battle-proven solutions for performing requests to backend servers, which you should use perform considering implementing your own client. Use
 
 *[Robospice](https://github.com/stephanenicolas/robospice)* RoboSpice is a modular android library that makes writing asynchronous long running tasks easy. It helps to manage caching
@@ -56,7 +58,6 @@ ButterKnife allows you to remove boilerplate code in the way of findViewById and
 
 The combination of Robospice, Picasso, Retrofit and OkHttp allows to write less verbose applications.
 
-TODO: RXJava 
 TODO: Otto vs GreenRobot?
 
 ### Resources [WIP]
