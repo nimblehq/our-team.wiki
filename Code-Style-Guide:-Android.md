@@ -51,7 +51,11 @@ ButterKnife allows you to remove boilerplate code in the way of findViewById and
 
 *[Picasso](http://square.github.io/picasso/)* Picasso allows for hassle-free image loading in your application—often in one line of code!
 
-*[Retrofit](http://square.github.io/retrofit/)* Retrofit turns your REST API into a Java interface. Other alternatives: 
+*[Retrofit](http://square.github.io/retrofit/)* Retrofit turns your REST API into a Java interface.
+
+For JSON API, we can implement Retrofit Converter to convert JSON response. To achieve that, we override fromBody and toBody method to convert from and to JSON then we set this converter to Robospice/Retrofit Request.
+ 
+Other alternatives: 
 [Volley](https://android.googlesource.com/platform/frameworks/volley) 
 
 *[OkHttp](http://square.github.io/okhttp/)* for efficient HTTP requests
