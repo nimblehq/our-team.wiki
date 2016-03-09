@@ -206,14 +206,14 @@ if (isAwesome == true) {} // Never do this.
 ## Conditionals
 Conditional bodies MUST use braces even when a conditional body could be written without braces (e.g., it is one line only) to prevent [errors](https://github.com/NYTimes/objective-c-style-guide/issues/26#issuecomment-22074256). These errors include adding a second line and expecting it to be part of the if-statement. Another, [even more dangerous defect](http://programmers.stackexchange.com/questions/16528/single-statement-if-block-braces-or-no/16530#16530) can happen where the line “inside” the if-statement is commented out, and the next line unwittingly becomes part of the if-statement. In addition, this style is more consistent with all other conditionals, and therefore more easily scannable.
 
-** Preferred **
+**Preferred**
 ```objective-c
 if (!error) {
   return success;
 }
 ```
 
-** Not Preferred **
+**Not Preferred**
 ```objective-c
 if (!error)
   return success;
