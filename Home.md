@@ -7,7 +7,7 @@ The toolkit and guidelines that power Nimbl3.
 * Javascript (TODO)
 * [Android](https://github.com/nimbl3/our-team/wiki/Code-Style-Guide:-Android)
 * [iOS (Objective-C)](https://github.com/nimbl3/our-team/wiki/iOS-Code-Style-Guide-(Objective-C))
-* iOS (Swift)
+* [iOS (Swift)](https://github.com/nimbl3/our-team/wiki/iOS-Code-Style-Guide-(Swift))
 
 ### iOS
 * [New feature in Xcode7](https://github.com/nimbl3/our-team/wiki/New-Feature-in-Xcode7)
