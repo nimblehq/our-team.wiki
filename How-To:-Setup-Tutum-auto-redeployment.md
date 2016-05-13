@@ -4,7 +4,7 @@ Tutum divides configuration into a few separate layers:
 
 * Repository - Docker repository with image history.
 * Node - a machine, for example EC2 or DO droplet.
-* Stack - several images configuration that work togather, for example: web and db images. Configuration is stored in yml file called Stacfile.
+* Stack - several images configuration that work togather, for example: web and db images. Configuration is stored in yml file called Stackfile.
 * Service - docker image and list of all containers from that image.
 * Container - particular docker container.
 
