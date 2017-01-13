@@ -46,7 +46,7 @@
  - [Workspace Cleanup Plugin](http://wiki.jenkins-ci.org/display/JENKINS/Workspace+Cleanup+Plugin)
 
 ###Getting started:
- - Create an admin account to access Jenkins.
+ - Starting the setup you will be ask for credential => create an admin account to access Jenkins.
  - Create a new Item, naming and pick **Multibranch Pipeline** as our desired project type. By using this type we can leverage most of the features from Blue Ocean such as Pull Request watcher, Branch watcher from their new layout, also simplify most of the setup requirements.
  - Configuration for Users of this machine:
    - Go System Preferences -> Users & Group -> add information to the `jenkins` users, set the Password and add it to Administrator group.
@@ -85,13 +85,20 @@
 
 ###Next step? 
 - Add the `Jenkinsfile` to the branch you want to have jenkins build trigger and push to see the magic happens!
+- Some useful tips during usage:
+ - To stop / start the server:
+   - launchctl unload /Library/LaunchDaemon/org.jenkins.plist
+   - launchctl load /Library/LaunchDaemon/org.jenkins.plist
+   - sometimes they could be in `/Library/LaunchAgents/org.jenkins.plist`, double check on your setup!
+ - To restart jenkins while there no freaking **RESTART** button around the GUI, this tip works:
+   - Go to: `http://your_jenkins_url/restart`
 
 ###Troubleshoot:
 - During the build process, jenkins may not find the proper path to execute (e.g adb: command not found, rspec: command not found). Make sure you add their path to Environment values or sometimes should recheck in your `~/.bash_profile`
 
 // Leave the trouble here
 
-Ref:
+###Ref:
 - https://github.com/jenkinsci/pipeline-plugin/blob/master/TUTORIAL.md
 - https://jenkins.io/doc/pipeline/examples/
 - https://jenkins.io/doc/pipeline/steps/workflow-basic-steps/
