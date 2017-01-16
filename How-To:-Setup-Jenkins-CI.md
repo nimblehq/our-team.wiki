@@ -86,16 +86,18 @@
 ###Next step? 
 - Add the `Jenkinsfile` to the branch you want to have jenkins build trigger and push to see the magic happens!
 - Some useful tips during usage:
- - To stop / start the server:
-   - launchctl unload /Library/LaunchDaemon/org.jenkins-ci.plist
-    - launchctl load /Library/LaunchDaemon/org.jenkins-ci.plist
-    - launchctl start /Library/LaunchDaemon/org.jenkins-ci.plist
-    - sometimes they could be in `/Library/LaunchAgents/org.jenkins.plist`, double check on your setup!
  - To restart jenkins while there no freaking **RESTART** button around the GUI, this tip works:
    - Go to: `http://your_jenkins_url/restart`
 
 ###Troubleshoot:
 - During the build process, jenkins may not find the proper path to execute (e.g adb: command not found, rspec: command not found). Make sure you add their path to Environment values or sometimes should recheck in your `~/.bash_profile`
+- Jenkins is unable to start:
+   - sudo chmod +x /Library/LaunchDaemons/org.jenkins-ci.plist
+    - sudo chown jenkins /var/log/jenkins
+    - launchctl unload /Library/LaunchDaemons/org.jenkins-ci.plist
+    - launchctl load /Library/LaunchDaemons/org.jenkins-ci.plist
+    - launchctl start /Library/LaunchDaemons/org.jenkins-ci.plist
+    - sometimes they could be in `/Library/LaunchAgents/org.jenkins.plist`, double check on your setup!
 
 // Leave the trouble here
 
