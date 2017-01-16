@@ -50,7 +50,7 @@
  - Create a new Item, naming and pick **Multibranch Pipeline** as our desired project type. By using this type we can leverage most of the features from Blue Ocean such as Pull Request watcher, Branch watcher from their new layout, also simplify most of the setup requirements.
  - Configuration for Users of this machine:
    - Go System Preferences -> Users & Group -> add information to the `jenkins` users, set the Password and add it to Administrator group.
-   - Login to this `jenkins` user to install: android sdk, android emulator, homebrew, ruby, rvm, npm, appium, rspec. In order to avoid many PATH issues, we should setup a separated, fresh environment for jenkins.
+   - Login to this `jenkins` user to install: android sdk, android emulator (specific emulator you are aiming to run the test), homebrew, ruby, rvm, npm, appium, rspec. In order to avoid many PATH issues, we should set them up in a separated, fresh environment of jenkins user.
    - Follow [these steps](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/) to create and add ssh key to GitHub. **DO NOT MOVE FORWARD IF** you receive failure when running `$ ssh -T git@github.com`.
  - Configuration from the top of jenkins (I'll go from simple to complex):
    - Manage Jenkins -> Global Tool Configuration:
@@ -61,9 +61,9 @@
    - Manage Jenkins -> Configure System:
        - Check on Environment variables and add these Values:
           - ANDROID_HOME: /path/to/your/Library/Android/sdk (example: /Users/Trung/Library/Android/sdk)
-          - PATH: `/usr/bin:/usr/local/bin:/bin:/usr/sbin:/sbin:`
+          - PATH: `/usr/bin:/usr/local/bin:/bin:/usr/sbin:/sbin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/tools:`
        - Jenkins Location:
-          - Jenkins URL: the public url to jenkins, I'm using ngrok now for testing so my link looks like: `http://6ae47a24.ngrok.io/`
+          - Jenkins URL: the public url to jenkins, I'm using ngrok now for testing so my link looks like: `https://some_code_in_here.ngrok.io/`
        - GitHub -> Add `Github Server`:
           - API (default): https://api.github.com
           - Tricky part: do this first before you continue: move to `Additional actions` and convert `Login & Password to token` and `From login and password` then `Create token credential`. Refresh the page before you move to the next step.
@@ -84,7 +84,7 @@
           - Choosing which commit to build: check on `Build origin branches` and `Build origin PRs (unmerged head)`
 
 ###Next step? 
-- Add the `Jenkinsfile` to the branch you want to have jenkins build trigger and push to see the magic happens!
+- Add the `Jenkinsfile` and related bash script files to the branch you want to have jenkins build trigger and push to see the magic happens!
 - Some useful tips during usage:
  - To restart jenkins while there no freaking **RESTART** button around the GUI, this tip works:
    - Go to: `http://your_jenkins_url/restart`
