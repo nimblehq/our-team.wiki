@@ -1,7 +1,8 @@
 ##Environment:
 - Mac OS X (to be able to use XCode, current setup: Mac OS X Yosemite - 10.10.5)
 - Java jdk1.8.0_112 (check your own: `$ echo $JAVA_HOME`)
-
+- Try installing the BlueOcean plugins @v1.0.0-b**16** (b17 breaks the system, damn!)
+ 
 ##Installations:
 - Get the jenkins-v2.x**.pkg** from: https://jenkins.io/
 - Go through the installation with default options (install at `/Users/Shared/Jenkins/Home` with address: `localhost:8080`)
