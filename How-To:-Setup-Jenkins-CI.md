@@ -61,7 +61,7 @@
       - Uncheck `Prevent Cross Site Request Forgery exploits` (//TODO: recheck this, but currently webhook will not be able to reach if we check this)
    - Manage Jenkins -> Configure System:
        - Check on Environment variables and add these Values:
-          - ANDROID_HOME: /path/to/your/Library/Android/sdk (example: /Users/Trung/Library/Android/sdk)
+          - ANDROID_HOME: /path/to/your/jenkins/Library/Android/sdk (example: /Users/Shared/Jenkins/Library/Android/sdk)
           - PATH: `/usr/bin:/usr/local/bin:/bin:/usr/sbin:/sbin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/tools:`
        - Jenkins Location:
           - Jenkins URL: the public url to jenkins, I'm using ngrok now for testing so my link looks like: `https://some_code_in_here.ngrok.io/`
