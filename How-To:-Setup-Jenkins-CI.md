@@ -87,8 +87,9 @@
 - Add the `Jenkinsfile` to the branch you want to have jenkins build trigger and push to see the magic happens!
 - Some useful tips during usage:
  - To stop / start the server:
-   - launchctl unload /Library/LaunchDaemon/org.jenkins.plist
-    - launchctl load /Library/LaunchDaemon/org.jenkins.plist
+   - launchctl unload /Library/LaunchDaemon/org.jenkins-ci.plist
+    - launchctl load /Library/LaunchDaemon/org.jenkins-ci.plist
+    - launchctl start /Library/LaunchDaemon/org.jenkins-ci.plist
     - sometimes they could be in `/Library/LaunchAgents/org.jenkins.plist`, double check on your setup!
  - To restart jenkins while there no freaking **RESTART** button around the GUI, this tip works:
    - Go to: `http://your_jenkins_url/restart`
