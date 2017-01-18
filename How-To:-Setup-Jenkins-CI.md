@@ -51,7 +51,7 @@
  - Create a new Item, naming and pick **Multibranch Pipeline** as our desired project type. By using this type we can leverage most of the features from Blue Ocean such as Pull Request watcher, Branch watcher from their new layout, also simplify most of the setup requirements.
  - Configuration for Users of this machine:
    - Go System Preferences -> Users & Group -> add information to the `jenkins` users, set the Password and add it to Administrator group.
-   - Login to this `jenkins` user to install: android sdk, android emulator (specific emulator you are aiming to run the test), homebrew, ruby, rvm, npm, appium, rspec. In order to avoid many PATH issues, we should set them up in a separated, fresh environment of jenkins user.
+   - Login to this `jenkins` user to install: android sdk, android emulator (specific emulator you are aiming to run the test), homebrew, ruby, rvm, npm, appium, rspec (check your own usage on which gems you need). In order to avoid many PATH issues, we should set them up in a separated, fresh environment of jenkins user.
    - Follow [these steps](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/) to create and add ssh key to GitHub. **DO NOT MOVE FORWARD IF** you receive failure when running `$ ssh -T git@github.com`.
  - Configuration from the top of jenkins (I'll go from simple to complex):
    - Manage Jenkins -> Global Tool Configuration:
