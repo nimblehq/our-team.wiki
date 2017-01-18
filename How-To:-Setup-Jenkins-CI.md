@@ -99,6 +99,9 @@
     - launchctl load /Library/LaunchDaemons/org.jenkins-ci.plist
     - launchctl start /Library/LaunchDaemons/org.jenkins-ci.plist
     - sometimes they could be in `/Library/LaunchAgents/org.jenkins.plist`, double check on your setup!
+- Credential for github: cannot find or add credential:
+    - Try adding from the `Credentials` on the left menu -> select project scope and add credential from username/password.
+    - Try adding from Jenkins scope -> `Manage Jenkins` -> `Configure System` -> `Github` -> `Advance` -> `Manage aditional GitHub actions` -> `Convert login and password to token`
 
 // Leave the trouble here
 
