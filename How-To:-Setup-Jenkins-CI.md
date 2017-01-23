@@ -93,12 +93,14 @@
 ###Troubleshoot:
 - During the build process, jenkins may not find the proper path to execute (e.g adb: command not found, rspec: command not found). Make sure you add their path to Environment values or sometimes should recheck in your `~/.bash_profile`
 - Jenkins is unable to start:
-   - sudo chmod +x /Library/LaunchDaemons/org.jenkins-ci.plist
-    - sudo chown jenkins /var/log/jenkins
-    - launchctl unload /Library/LaunchDaemons/org.jenkins-ci.plist
-    - launchctl load /Library/LaunchDaemons/org.jenkins-ci.plist
-    - launchctl start /Library/LaunchDaemons/org.jenkins-ci.plist
-    - sometimes they could be in `/Library/LaunchAgents/org.jenkins.plist`, double check on your setup!
+   - Make it always started at booting: `$ sudo defaults write /Library/LaunchDaemons/org.jenkins-ci RunAtLoad -bool YES`
+   - or Manually: 
+     - sudo chmod +x /Library/LaunchDaemons/org.jenkins-ci.plist
+     - sudo chown jenkins /var/log/jenkins
+     - launchctl unload /Library/LaunchDaemons/org.jenkins-ci.plist
+     - launchctl load /Library/LaunchDaemons/org.jenkins-ci.plist
+     - launchctl start /Library/LaunchDaemons/org.jenkins-ci.plist
+     - sometimes they could be in `/Library/LaunchAgents/org.jenkins.plist`, double check on your setup!
 - Credential for github: cannot find or add credential:
     - Try adding from the `Credentials` on the left menu -> select project scope and add credential from username/password.
     - Try adding from Jenkins scope -> `Manage Jenkins` -> `Configure System` -> `Github` -> `Advance` -> `Manage aditional GitHub actions` -> `Convert login and password to token`
