@@ -93,7 +93,7 @@
 ###Troubleshoot:
 - During the build process, jenkins may not find the proper path to execute (e.g adb: command not found, rspec: command not found). Make sure you add their path to Environment values or sometimes should recheck in your `~/.bash_profile`
 - Jenkins is unable to start:
-   - Make it always started at booting: `$ sudo defaults write /Library/LaunchDaemons/org.jenkins-ci RunAtLoad -bool YES`
+   - Make it always start at booting: `$ sudo defaults write /Library/LaunchDaemons/org.jenkins-ci RunAtLoad -bool YES`
    - or Manually: 
      - sudo chmod +x /Library/LaunchDaemons/org.jenkins-ci.plist
      - sudo chown jenkins /var/log/jenkins
