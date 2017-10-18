@@ -105,6 +105,7 @@
     - Try adding from the `Credentials` on the left menu -> select project scope and add credential from username/password.
     - Try adding from Jenkins scope -> `Manage Jenkins` -> `Configure System` -> `Github` -> `Advance` -> `Manage aditional GitHub actions` -> `Convert login and password to token`
 
+- Make sure that you grant chown to usr/local to `jenkins` user: `sudo chown -Rv jenkins /usr/local`
 // Leave the trouble here
 
 ###Ref:
